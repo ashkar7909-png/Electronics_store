@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - One Stop Electronics</title>
+<link rel="stylesheet" href="buyNow.css">
+</head>
+
+<body style="font-family:Arial; text-align:center; background:#f4f4f4;">
+
+<h1>Checkout</h1>
+
+<div style="background:white; width:300px; margin:auto; padding:20px; border-radius:8px;">
+
+<h2>Order Summary</h2>
+
+<p><b>Product:</b> iPhone 17</p>
+<p><b>Price:</b> ₹79,999</p>
+<p><b>Quantity:</b> 1</p>
+
+<hr>
+
+<h3>Total: ₹79,999</h3>
+
+<br>
+
+<!-- Button to open popup -->
+<button onclick="document.getElementById('popup').showModal()" 
+style="padding:10px 20px; background:orange; border:none; border-radius:5px; cursor:pointer;">
+Cash on Delivery
+</button>
+
+</div>
+
+<!-- Popup box -->
+<dialog id="popup">
+
+<h2>Order Confirmed 🎉</h2>
+
+<p>Your order will be delivered soon.<br>
+Payment Method: <b>Cash on Delivery</b></p>
+
+<br>
+
+<button onclick="document.getElementById('popup').close()">OK</button>
+
+</dialog>
+
+</body>
+</html>

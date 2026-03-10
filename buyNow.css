@@ -1,0 +1,53 @@
+body{
+font-family: Arial, sans-serif;
+text-align: center;
+background: #f4f4f4;
+margin: 0;
+padding: 0;
+}
+
+h1{
+margin-top: 40px;
+}
+
+/* Order Box */
+
+div{
+background: white;
+width: 300px;
+margin: auto;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Cash on Delivery Button */
+
+button{
+padding: 10px 20px;
+background: orange;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 16px;
+color: white;
+}
+
+button:hover{
+background: #e68a00;
+}
+
+/* Popup Box */
+
+dialog{
+border: none;
+border-radius: 10px;
+padding: 25px;
+box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Popup Background */
+
+dialog::backdrop{
+background: rgba(0,0,0,0.5);
+}
